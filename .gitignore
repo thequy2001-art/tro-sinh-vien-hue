@@ -1,0 +1,6 @@
+# Tệp có số điện thoại chủ trọ, tuyệt đối không đưa lên đây
+DuLieu.gs
+may-chu/
+*.xlsx
+*.csv
+*.zip

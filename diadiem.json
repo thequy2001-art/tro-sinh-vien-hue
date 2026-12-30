@@ -1,0 +1,223 @@
+[
+{
+"i": "dhh",
+"l": "dh",
+"t": "Đại học Huế",
+"dc": "3 Lê Lợi",
+"w": "https://hueuni.edu.vn",
+"x": -1389,
+"y": 1080,
+"cq": 1
+},
+{
+"i": "dhs",
+"l": "dh",
+"t": "Trường Đại học Sư phạm",
+"dc": "34 Lê Lợi",
+"w": "https://www.dhsphue.edu.vn",
+"x": -15,
+"y": 21
+},
+{
+"i": "dht",
+"l": "dh",
+"t": "Trường Đại học Khoa học",
+"dc": "77 Nguyễn Huệ",
+"w": "https://husc.hueuni.edu.vn",
+"x": 13,
+"y": 938
+},
+{
+"i": "dhy",
+"l": "dh",
+"t": "Trường Đại học Y - Dược",
+"dc": "6 Ngô Quyền",
+"w": "https://www.huemed-univ.edu.vn",
+"x": -556,
+"y": 980
+},
+{
+"i": "dhf",
+"l": "dh",
+"t": "Trường Đại học Ngoại ngữ",
+"dc": "57 Nguyễn Khoa Chiêm",
+"w": "https://hucfl.edu.vn",
+"x": 813,
+"y": 2770
+},
+{
+"i": "dhk",
+"l": "dh",
+"t": "Trường Đại học Kinh tế, cơ sở Hồ Đắc Di",
+"dc": "Đường Hồ Đắc Di",
+"w": "https://hce.hueuni.edu.vn",
+"x": 1345,
+"y": 2696
+},
+{
+"i": "dhk2",
+"l": "dh",
+"t": "Trường Đại học Kinh tế, cơ sở Phùng Hưng",
+"dc": "100 Phùng Hưng",
+"w": "https://hce.hueuni.edu.vn",
+"x": -2102,
+"y": -884
+},
+{
+"i": "dhl",
+"l": "dh",
+"t": "Trường Đại học Nông Lâm",
+"dc": "102 Phùng Hưng",
+"w": "https://huaf.edu.vn",
+"x": -2115,
+"y": -1029
+},
+{
+"i": "dha",
+"l": "dh",
+"t": "Trường Đại học Luật",
+"dc": "Đường Võ Văn Kiệt",
+"w": "https://hul.edu.vn",
+"x": 1773,
+"y": 3265
+},
+{
+"i": "dhn",
+"l": "dh",
+"t": "Trường Đại học Nghệ thuật",
+"dc": "10 Tô Ngọc Vân",
+"w": "https://hufa.hueuni.edu.vn",
+"x": -1950,
+"y": -1102
+},
+{
+"i": "dhd",
+"l": "dh",
+"t": "Trường Du lịch",
+"dc": "22 Lâm Hoằng",
+"w": "https://hat.hueuni.edu.vn",
+"x": 806,
+"y": -1112
+},
+{
+"i": "dhe",
+"l": "dh",
+"t": "Trường Kỹ thuật và Công nghệ",
+"dc": "1 Điện Biên Phủ",
+"w": "https://huet.hueuni.edu.vn",
+"gc": "Thành lập tháng 10/2026, gồm cả Khoa Quốc tế trước đây. Vị trí ghim ước chừng."
+},
+{
+"i": "dhc",
+"l": "dh",
+"t": "Khoa Giáo dục Thể chất",
+"dc": "52 Hồ Đắc Di",
+"w": "http://fpe.hueuni.edu.vn",
+"x": 999,
+"y": 2554
+},
+{
+"i": "lrc",
+"l": "dh",
+"t": "Trung tâm Học liệu Đại học Huế",
+"dc": "20 Lê Lợi",
+"w": "https://www.lrc-hueuni.edu.vn",
+"x": -507,
+"y": 424,
+"cq": 1
+},
+{
+"i": "dpx",
+"l": "tk",
+"t": "Trường Đại học Phú Xuân",
+"dc": "176 Trần Phú",
+"w": "https://phuxuan.edu.vn",
+"x": -741,
+"y": 1936
+},
+{
+"i": "hva",
+"l": "tk",
+"t": "Học viện Âm nhạc Huế",
+"dc": "1 Lê Lợi",
+"w": "http://hocvienamnhachue.edu.vn",
+"x": -1549,
+"y": 1035
+},
+{
+"i": "hueic",
+"l": "tk",
+"t": "Trường Cao đẳng Công nghiệp Huế",
+"dc": "70 Nguyễn Huệ",
+"w": "https://hueic.edu.vn",
+"x": -483,
+"y": 1252
+},
+{
+"i": "hueic2",
+"l": "tk",
+"t": "Trường Cao đẳng Công nghiệp Huế, cơ sở 2",
+"dc": "Đường Văn Tiến Dũng",
+"w": "https://hueic.edu.vn",
+"x": 2919,
+"y": 1450
+},
+{
+"i": "cdh",
+"l": "tk",
+"t": "Trường Cao đẳng Huế",
+"dc": "365 Điện Biên Phủ",
+"w": "https://cdhue.edu.vn",
+"x": -1052,
+"y": 3096
+},
+{
+"i": "cdh2",
+"l": "tk",
+"t": "Trường Cao đẳng Huế, cơ sở Nguyễn Huệ",
+"dc": "123 Nguyễn Huệ",
+"w": "https://cdhue.edu.vn",
+"x": 567,
+"y": 926
+},
+{
+"i": "huetc",
+"l": "tk",
+"t": "Trường Cao đẳng Du lịch Huế",
+"dc": "4 Trần Quang Khải",
+"w": "https://huetc.edu.vn",
+"x": 366,
+"y": 84
+},
+{
+"i": "aulac",
+"l": "tk",
+"t": "Trường Cao đẳng Âu Lạc Huế",
+"dc": "146-150 An Dương Vương",
+"w": "https://aulachue.edu.vn"
+},
+{
+"i": "ktxtb",
+"l": "ktx",
+"t": "Ký túc xá Trường Bia",
+"dc": "40-42 Nguyễn Khánh Toàn",
+"w": "https://ssc.hueuni.edu.vn",
+"x": 864,
+"y": 2689,
+"dt": "0234 3824 198",
+"p": 574,
+"qm": "10 tòa nhà 4 đến 5 tầng (khu A 7 tòa, khu B 3 tòa), 574 phòng, mỗi phòng 2 đến 8 người"
+},
+{
+"i": "ktxtl",
+"l": "ktx",
+"t": "Ký túc xá Tây Lộc",
+"dc": "100 Trần Văn Kỷ",
+"w": "https://ssc.hueuni.edu.vn",
+"x": -2464,
+"y": -1023,
+"dt": "0234 3824 198",
+"p": 60,
+"qm": "5 tòa nhà 2 tầng, 60 phòng"
+}
+]

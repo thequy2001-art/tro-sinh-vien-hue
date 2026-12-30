@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><title>Trọ sinh viên Huế</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b7bea"/><stop offset="1" stop-color="#00308a"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#g)"/><path fill="#fff" d="M52 222C146 220 212 172 256 82c44 90 110 138 204 140-8 34-38 48-72 43-58-8-103-46-132-91-29 45-74 83-132 91-34 5-64-9-72-43z"/>
+<path fill="#fff" fill-rule="evenodd" d="M150 287c46-12 82-40 106-75 24 35 60 63 106 75v95a22 22 0 0 1-22 22H172a22 22 0 0 1-22-22z"/>
+<path fill="#0050b8" d="M256 258a56 56 0 0 1 56 56c0 40-38 62-56 90-18-28-56-50-56-90a56 56 0 0 1 56-56z"/>
+<path fill="#ffd21f" d="M256 272a42 42 0 0 1 42 42c0 29-26 46-42 68-16-22-42-39-42-68a42 42 0 0 1 42-42z"/><circle cx="256" cy="313" r="17" fill="#0050b8"/>
+<path fill="none" stroke="#8fd3ff" stroke-width="13" stroke-linecap="round" d="M112 448q36-30 72 0q36-30 72 0q36-30 72 0q36-30 72 0"/></svg>
