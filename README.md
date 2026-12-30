@@ -2,7 +2,8 @@
 
 Ứng dụng web cộng đồng giúp tân sinh viên tìm trọ gần trường ở Huế, và để sinh viên đang ở trọ xác nhận thông tin cho khóa sau.
 
-- Chấm đỏ: nhà trọ chưa xác nhận. Xanh: đã có sinh viên xác nhận.
+- Chấm đỏ: nhà trọ chưa xác nhận. Xanh: đã được sinh viên, chủ trọ hoặc Đội Cờ đỏ xác nhận.
+- Chủ trọ báo còn chỗ hoặc hết chỗ.
 - Lọc theo trường, giá, phường, tiện ích; lưu và so sánh nhà trọ.
 - Cài được lên màn hình chính điện thoại.
 
